@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PHPUnit">
+    <option name="directories">
+      <list>
+        <option value="$PROJECT_DIR$/services/tuition-service/tests/Unit" />
+        <option value="$PROJECT_DIR$/services/tuition-service/tests/Feature" />
+        <option value="$PROJECT_DIR$/services/order-service/tests/Unit" />
+        <option value="$PROJECT_DIR$/services/order-service/tests/Feature" />
+        <option value="$PROJECT_DIR$/services/inventory-service/tests/Unit" />
+        <option value="$PROJECT_DIR$/services/inventory-service/tests/Feature" />
+        <option value="$PROJECT_DIR$/services/auth-service/tests/Unit" />
+        <option value="$PROJECT_DIR$/services/auth-service/tests/Feature" />
+        <option value="$PROJECT_DIR$/services/payment-service/tests/Unit" />
+        <option value="$PROJECT_DIR$/services/payment-service/tests/Feature" />
+        <option value="$PROJECT_DIR$/services/delivery-service/tests/Unit" />
+        <option value="$PROJECT_DIR$/services/delivery-service/tests/Feature" />
+        <option value="$PROJECT_DIR$/services/restaurant-service/tests/Unit" />
+        <option value="$PROJECT_DIR$/services/restaurant-service/tests/Feature" />
+        <option value="$PROJECT_DIR$/api-gateway/tests/Unit" />
+        <option value="$PROJECT_DIR$/api-gateway/tests/Feature" />
+      </list>
+    </option>
+  </component>
+</project>

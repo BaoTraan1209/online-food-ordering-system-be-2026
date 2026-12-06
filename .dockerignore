@@ -1,0 +1,10 @@
+.git
+.idea
+**/.env
+**/.env.*
+**/vendor
+**/node_modules
+**/.phpunit.cache
+**/storage/logs/*
+**/storage/framework/cache/*
+.DS_Store
